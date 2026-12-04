@@ -1,2 +1,0 @@
-# IPs
-Ip blocked
